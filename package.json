@@ -15,7 +15,7 @@
     "@astrojs/rss": "latest",
     "@astrojs/sitemap": "latest",
     "astro": "latest",
-    "katex": "latest",
+    "katex": "0.16.47",
     "rehype-katex": "latest",
     "remark-math": "latest"
   },

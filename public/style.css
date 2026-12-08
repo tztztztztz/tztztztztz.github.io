@@ -29,6 +29,10 @@ nav a { color:var(--muted); }
 .prose h3 { margin:1.8em 0 .6em; font-size:1.25rem; }
 .prose p,.prose ul,.prose ol { margin:1.1em 0; }
 .prose img { max-width:100%; }
+.prose #unit-square-diagram { max-width:288px; margin:1.5em auto; text-align:center; }
+.prose #unit-square-diagram img { height:auto; }
+.prose #nested-interval-diagram { max-width:400px; margin:1.5em auto; text-align:center; }
+.prose #nested-interval-diagram img { height:auto; }
 .prose blockquote { margin:1.5em 0; padding-left:18px; border-left:3px solid var(--line); color:var(--muted); }
 .prose code { padding:.12em .32em; background:#f1f1ee; border-radius:3px; font:.88em ui-monospace,SFMono-Regular,Consolas,monospace; }
 .prose pre { overflow:auto; margin:1.8em 0; padding:22px 24px; background:#f1f1ee !important; border:0; border-radius:8px; font-size:.86rem; line-height:1.65; }
